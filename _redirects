@@ -1,0 +1,5 @@
+# trailing slash consistency on category roots
+/ne/panauti /ne/panauti/ 301
+/en/panauti /en/panauti/ 301
+# legacy
+/news/* /ne/:splat 301
